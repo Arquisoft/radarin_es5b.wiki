@@ -8,7 +8,7 @@ Los puntos de la documentación se repartieron de la siguiente forma:
 9,11 - Daniel Pérez Prádanos
 
 ###Asistentes a la reunión
- * Eric Almeida Tomás
+ * Eric Almeda Tomás
  * Alex Caso Díaz
  * Ignacio González Sánchez
  * Antonio Fernández Flambó 

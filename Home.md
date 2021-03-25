@@ -1,4 +1,4 @@
-# Reuniones
+## Reuniones
 
 1. [Reunión 1](https://github.com/Arquisoft/radarin_es5b/wiki/Reuni%C3%B3n-1)
 2. [Reunión 2](https://github.com/Arquisoft/radarin_es5b/wiki/Reuni%C3%B3n-2)

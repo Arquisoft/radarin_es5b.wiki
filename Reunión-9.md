@@ -33,8 +33,7 @@ Ignacio:
 		Interfaz de administrador en la webapp.
 		
 - Álex Caso Díaz\
-		Actualizar las ubicaciones de los amigos en el mapa.
-		Investigar alternativas a react native.
+		Actualizar las ubicaciones de los amigos en el mapa e investigar alternativas a react native.
 
 - Global\
 		Cada uno realizará las pruebas en sus apartados realizados.

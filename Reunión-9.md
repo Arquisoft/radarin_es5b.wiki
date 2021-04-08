@@ -23,7 +23,7 @@ Ignacio:
 		Loguearse conectándose a la rest api y mandar las ubicaciones al servidor y guardarlas en el pod.
 
 - Daniel Pérez Prádanos\
-		Gestión baneo de usuarios en la api rest.
+		Gestionar los baneos de usuarios en la api rest.
 
 - Ignacio González Sánchez\
 		Mostrar notificaciones en la webapp cuando un amigo entra en tu radio de distancia.

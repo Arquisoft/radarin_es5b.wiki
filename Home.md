@@ -12,3 +12,4 @@
 - [Reunión 9](https://github.com/Arquisoft/radarin_es5b/wiki/Reuni%C3%B3n-9)
 - [Reunión 10](https://github.com/Arquisoft/radarin_es5b/wiki/Reuni%C3%B3n-10)
 - [Reunión 11](https://github.com/Arquisoft/radarin_es5b/wiki/Reuni%C3%B3n-11)
+- [Reunión 12](https://github.com/Arquisoft/radarin_es5b/wiki/Reuni%C3%B3n-12)
